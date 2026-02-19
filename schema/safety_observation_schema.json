@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SafetyObservationExtraction",
+  "description": "Schema for extracting structured fields from construction safety observation and near-miss reports. Used with Agent Bricks Information Extraction brick.",
+  "type": "object",
+  "properties": {
+    "hazard_type": {
+      "type": "string",
+      "description": "Category of hazard: e.g., Fall hazard, Electrical, Struck-by, Respiratory/silica, Fire/hot work, PPE, Housekeeping, Excavation"
+    },
+    "severity": {
+      "type": "string",
+      "description": "Risk level: Critical, High, Medium, or Low",
+      "enum": ["Critical", "High", "Medium", "Low"]
+    },
+    "location": {
+      "type": "string",
+      "description": "Specific location on site: building, floor, area, grid, or zone"
+    },
+    "date": {
+      "type": "string",
+      "description": "Date of observation in YYYY-MM-DD format"
+    },
+    "corrective_action": {
+      "type": "string",
+      "description": "Action taken or required to address the hazard"
+    },
+    "observed_by": {
+      "type": "string",
+      "description": "Name or role of person who made the observation (e.g., superintendent, safety officer)"
+    },
+    "report_id": {
+      "type": "string",
+      "description": "Report or reference number if present (e.g., SV-2024-0892, NM-2024-1103)"
+    },
+    "project_site": {
+      "type": "string",
+      "description": "Project or site name"
+    }
+  },
+  "required": ["hazard_type", "severity", "location", "corrective_action"]
+}

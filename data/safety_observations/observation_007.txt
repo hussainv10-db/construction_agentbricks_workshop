@@ -1,0 +1,15 @@
+NEAR-MISS / HAZARD REPORT
+Project: Suffolk Data Center Build
+Ref: NM-2024-1210
+Date: 2024-11-28
+Reported by: R. Torres, Superintendent
+
+Description: Forklift carrying pallet of conduit turned in tight aisle; pallet struck stacked material. Material did not fall but could have struck workers 10 ft away. Forklift operator did not sound horn; speed was excessive for the aisle.
+
+No injury. Area was cleared and material restacked and secured.
+
+Hazard type: Struck-by / material handling
+Severity: Medium
+Location: Interior corridor, Building 1, between Grids C and D
+Corrective action: Forklift training refresher for operator; speed limit and horn policy reinforced in daily huddle. Aisle width and stacking limits reviewed with logistics lead.
+Observed by: R. Torres

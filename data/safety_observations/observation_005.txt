@@ -1,0 +1,15 @@
+FIELD OBSERVATION REPORT
+Project: Harbor View Tower – Phase 2
+ID: FO-2024-1124
+Date: 2024-11-24
+By: J. Martinez, Site Superintendent
+
+Positive observation: Rigging crew setting steel followed proper lift plan. Tag lines in use, exclusion zone respected, signal person clearly visible. Good communication with crane operator.
+
+One concern: Storage area for rigging hardware (shackles, slings) was cluttered; several slings on ground with unclear inspection status. Recommend designated storage and inspection log.
+
+Hazard type: Housekeeping / rigging integrity
+Severity: Low
+Location: Laydown area east of Building A, rigging storage
+Corrective action: Foreman to organize rigging storage and post inspection dates. No work stoppage.
+Observed by: J. Martinez

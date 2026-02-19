@@ -1,0 +1,15 @@
+SAFETY OBSERVATION – PPE
+Site: Riverside Medical Center Expansion
+Report: SV-2024-1198
+Date: 2024-11-26
+Observer: M. Chen, Safety Officer
+
+Observation: Two workers on scissor lift (12 ft platform) without fall protection. Company policy and OSHA require restraint or fall arrest when working from mobile elevated work platforms. Both workers were installing ceiling grid.
+
+Work was stopped. Workers were provided harnesses and lanyards; lift was taken out of service until both completed MEWP and fall protection training (same day).
+
+Hazard type: Fall hazard – MEWP
+Severity: High
+Location: Building B, 2nd floor corridor, Room 2-104
+Corrective action: Training completed; lift returned to service with harnesses in use. Spot checks scheduled for next 3 days.
+Observed by: M. Chen

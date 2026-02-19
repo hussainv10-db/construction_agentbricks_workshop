@@ -1,0 +1,16 @@
+INSPECTION NOTE – DAILY SAFETY WALK
+Project: Suffolk Data Center Build
+Date: 2024-11-20
+Inspector: R. Torres, Superintendent
+
+Finding: Multiple workers in excavation area (8 ft depth) without proper egress. Only one ladder present for 4 workers. Soil type B; shoring in place but egress not per OSHA 1926.651.
+
+Additional: Hard hats and high-vis vests in use. No standing water. No gas monitoring observed for confined space adjacent to excavation.
+
+Action: Additional ladder installed within 2 hours. Site safety manager notified. Egress requirement (one means per 25 ft) reviewed with crew and foreman.
+
+Hazard type: Struck-by / excavation egress
+Severity: Medium
+Location: North side of site, excavation zone 3, approx. 40 ft from building line
+Corrective action: Second ladder installed; 10-minute stand-down for egress and excavation safety. Documented in inspection log.
+Observed by: R. Torres

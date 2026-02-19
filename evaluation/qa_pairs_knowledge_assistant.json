@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is our procedure for leading edge work when temporary guardrails are removed?",
+    "expected_topics": ["guardrails", "leading edge", "fall protection", "reinstall", "safety monitor"]
+  },
+  {
+    "question": "When is lockout/tagout required before electrical work?",
+    "expected_topics": ["LOTO", "lockout", "tagout", "de-energized", "electrical", "panel"]
+  },
+  {
+    "question": "What are the egress requirements for excavations?",
+    "expected_topics": ["egress", "excavation", "ladder", "OSHA", "25 ft"]
+  },
+  {
+    "question": "What controls are required for concrete cutting or grinding that produces silica dust?",
+    "expected_topics": ["silica", "dust", "ventilation", "respiratory protection", "SDS", "HEPA"]
+  },
+  {
+    "question": "Is fall protection required when working from a scissor lift or MEWP?",
+    "expected_topics": ["scissor lift", "MEWP", "fall protection", "harness", "restraint"]
+  },
+  {
+    "question": "What are the hot work permit and fire watch requirements?",
+    "expected_topics": ["hot work", "fire watch", "permit", "fire extinguisher"]
+  },
+  {
+    "question": "What should workers do before using extension cords or power tools?",
+    "expected_topics": ["cord inspection", "damaged cord", "GFCI", "pre-use inspection"]
+  },
+  {
+    "question": "Where can I find our PPE requirements for grinding and cutting operations?",
+    "expected_topics": ["PPE", "eye protection", "grinding", "cutting"]
+  }
+]

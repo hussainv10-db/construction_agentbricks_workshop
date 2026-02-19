@@ -1,0 +1,20 @@
+SAFETY OBSERVATION REPORT
+Project: Harbor View Tower – Phase 2
+Report ID: SV-2024-0892
+Date: 2024-11-15
+Observer: J. Martinez, Site Superintendent
+
+OBSERVATION:
+Worker observed on 4th floor slab edge without fall protection. No guardrail in place at the leading edge where rebar was being placed. Worker was approximately 12 feet from the next protected section. No safety monitor designated in the area.
+
+CONDITION:
+Leading edge work in progress; temporary guardrail had been removed to allow material delivery and was not reinstalled. Weather clear, visibility good.
+
+ACTION TAKEN:
+Work was stopped immediately. Crew was briefed on fall protection requirements. Temporary guardrails were reinstalled before work resumed. Toolbox talk scheduled for next shift on leading edge procedures.
+
+HAZARD TYPE: Fall hazard – leading edge
+SEVERITY: High
+LOCATION: Building A, 4th floor, north wing, grid 4-B
+
+Corrective action: Reinstall guardrails; designate safety monitor for leading edge work until permanent rails in place. Follow-up inspection required within 24 hours.

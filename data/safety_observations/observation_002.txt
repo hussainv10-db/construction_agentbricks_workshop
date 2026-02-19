@@ -1,0 +1,20 @@
+NEAR-MISS REPORT
+Site: Riverside Medical Center Expansion
+Report #: NM-2024-1103
+Date: 2024-11-18
+Reported by: M. Chen, Safety Officer
+
+DESCRIPTION:
+Electrician was preparing to connect temporary power to a panel. Panel was not verified de-energized and lockout/tagout was not applied. Another worker noticed the oversight and stopped the work before contact. No injury.
+
+ROOT CAUSE (PRELIMINARY):
+Rushed to meet schedule; LOTO procedure was skipped. Pre-task checklist was not completed.
+
+IMMEDIATE ACTIONS:
+All electrical work in the area was halted. LOTO training refresher required for the crew. Panel was properly locked out and verified zero energy before work continued.
+
+Hazard category: Electrical
+Severity: Critical (near-miss)
+Location: Basement level B1, electrical room 2, Panel E-204
+Observed by: M. Chen
+Corrective action: Mandatory LOTO refresher for electrical crew; daily LOTO verification for next 5 days. Incident entered in safety tracking.

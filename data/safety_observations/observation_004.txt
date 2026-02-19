@@ -1,0 +1,17 @@
+SAFETY OBSERVATION
+Job: West End Residential – Tower 1
+Ref: SO-2024-556
+Date: 2024-11-22
+Observer: K. Williams, Field Engineer
+
+Observation: Worker cutting concrete block with gasoline-powered saw in enclosed stairwell. No ventilation. No dust controls. No respiratory protection observed. Dust accumulation on stairs and landing.
+
+Discussion with foreman: Saw was brought in to speed up fit-up; proper dust collection equipment was on order but not yet on site. Worker was not fit-tested for respirator.
+
+Stop work issued until: (1) Saw moved to well-ventilated area or dust extraction in use, (2) Respiratory protection per SDS and company policy.
+
+Hazard type: Respiratory / silica dust
+Severity: High
+Location: Tower 1, Stairwell B, levels 2–3
+Corrective action: Saw relocated to exterior; dust controls and PPE per SDS before resuming. Order for HEPA vacuum and shroud expedited.
+Observed by: K. Williams

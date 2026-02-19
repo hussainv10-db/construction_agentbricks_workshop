@@ -1,0 +1,15 @@
+SAFETY OBSERVATION REPORT
+Project: Harbor View Tower – Phase 2
+Report ID: SV-2024-1255
+Date: 2024-12-02
+Observer: J. Martinez, Site Superintendent
+
+Observation: Welding operations in progress on 3rd floor. Welding screens in place. Fire watch was not designated; no fire extinguisher within 25 ft. Hot work permit was signed but fire watch name was blank.
+
+Work was paused until fire watch was assigned and extinguisher placed. Permit was updated and brief was held.
+
+Hazard type: Fire / hot work
+Severity: Medium
+Location: Building A, 3rd floor, grid 3-C, structural steel connection
+Corrective action: Fire watch assigned and trained; extinguisher placed. Hot work permit process reviewed with all foremen.
+Observed by: J. Martinez

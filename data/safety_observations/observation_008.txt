@@ -1,0 +1,14 @@
+DAILY INSPECTION – SAFETY OBSERVATION
+Job: West End Residential – Tower 1
+Date: 2024-11-30
+Inspector: K. Williams, Field Engineer
+
+Finding: Extension cord with visible damage (cut in jacket, exposed conductor) in use at temporary power drop on 5th floor. Cord was feeding a drill and grinder. Ground pin was present but cord should have been removed from service.
+
+Cord was tagged out and replaced. Worker was unaware of damage; pre-use inspection of cords was not done.
+
+Hazard type: Electrical – damaged equipment
+Severity: High
+Location: Tower 1, 5th floor, west side, temporary power zone
+Corrective action: Damaged cord discarded. Toolbox talk on cord inspection and GFCI use. All cords on floor audited same day.
+Observed by: K. Williams

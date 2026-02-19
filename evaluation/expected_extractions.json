@@ -1,0 +1,132 @@
+[
+  {
+    "source_file": "observation_001.txt",
+    "expected": {
+      "hazard_type": "Fall hazard – leading edge",
+      "severity": "High",
+      "location": "Building A, 4th floor, north wing, grid 4-B",
+      "date": "2024-11-15",
+      "corrective_action": "Reinstall guardrails; designate safety monitor for leading edge work until permanent rails in place. Follow-up inspection required within 24 hours.",
+      "observed_by": "J. Martinez",
+      "report_id": "SV-2024-0892",
+      "project_site": "Harbor View Tower – Phase 2"
+    }
+  },
+  {
+    "source_file": "observation_002.txt",
+    "expected": {
+      "hazard_type": "Electrical",
+      "severity": "Critical",
+      "location": "Basement level B1, electrical room 2, Panel E-204",
+      "date": "2024-11-18",
+      "corrective_action": "Mandatory LOTO refresher for electrical crew; daily LOTO verification for next 5 days. Incident entered in safety tracking.",
+      "observed_by": "M. Chen",
+      "report_id": "NM-2024-1103",
+      "project_site": "Riverside Medical Center Expansion"
+    }
+  },
+  {
+    "source_file": "observation_003.txt",
+    "expected": {
+      "hazard_type": "Struck-by / excavation egress",
+      "severity": "Medium",
+      "location": "North side of site, excavation zone 3, approx. 40 ft from building line",
+      "date": "2024-11-20",
+      "corrective_action": "Second ladder installed; 10-minute stand-down for egress and excavation safety. Documented in inspection log.",
+      "observed_by": "R. Torres",
+      "report_id": null,
+      "project_site": "Suffolk Data Center Build"
+    }
+  },
+  {
+    "source_file": "observation_004.txt",
+    "expected": {
+      "hazard_type": "Respiratory / silica dust",
+      "severity": "High",
+      "location": "Tower 1, Stairwell B, levels 2–3",
+      "date": "2024-11-22",
+      "corrective_action": "Saw relocated to exterior; dust controls and PPE per SDS before resuming. Order for HEPA vacuum and shroud expedited.",
+      "observed_by": "K. Williams",
+      "report_id": "SO-2024-556",
+      "project_site": "West End Residential – Tower 1"
+    }
+  },
+  {
+    "source_file": "observation_005.txt",
+    "expected": {
+      "hazard_type": "Housekeeping / rigging integrity",
+      "severity": "Low",
+      "location": "Laydown area east of Building A, rigging storage",
+      "date": "2024-11-24",
+      "corrective_action": "Foreman to organize rigging storage and post inspection dates. No work stoppage.",
+      "observed_by": "J. Martinez",
+      "report_id": "FO-2024-1124",
+      "project_site": "Harbor View Tower – Phase 2"
+    }
+  },
+  {
+    "source_file": "observation_006.txt",
+    "expected": {
+      "hazard_type": "Fall hazard – MEWP",
+      "severity": "High",
+      "location": "Building B, 2nd floor corridor, Room 2-104",
+      "date": "2024-11-26",
+      "corrective_action": "Training completed; lift returned to service with harnesses in use. Spot checks scheduled for next 3 days.",
+      "observed_by": "M. Chen",
+      "report_id": "SV-2024-1198",
+      "project_site": "Riverside Medical Center Expansion"
+    }
+  },
+  {
+    "source_file": "observation_007.txt",
+    "expected": {
+      "hazard_type": "Struck-by / material handling",
+      "severity": "Medium",
+      "location": "Interior corridor, Building 1, between Grids C and D",
+      "date": "2024-11-28",
+      "corrective_action": "Forklift training refresher for operator; speed limit and horn policy reinforced in daily huddle. Aisle width and stacking limits reviewed with logistics lead.",
+      "observed_by": "R. Torres",
+      "report_id": "NM-2024-1210",
+      "project_site": "Suffolk Data Center Build"
+    }
+  },
+  {
+    "source_file": "observation_008.txt",
+    "expected": {
+      "hazard_type": "Electrical – damaged equipment",
+      "severity": "High",
+      "location": "Tower 1, 5th floor, west side, temporary power zone",
+      "date": "2024-11-30",
+      "corrective_action": "Damaged cord discarded. Toolbox talk on cord inspection and GFCI use. All cords on floor audited same day.",
+      "observed_by": "K. Williams",
+      "report_id": null,
+      "project_site": "West End Residential – Tower 1"
+    }
+  },
+  {
+    "source_file": "observation_009.txt",
+    "expected": {
+      "hazard_type": "Fire / hot work",
+      "severity": "Medium",
+      "location": "Building A, 3rd floor, grid 3-C, structural steel connection",
+      "date": "2024-12-02",
+      "corrective_action": "Fire watch assigned and trained; extinguisher placed. Hot work permit process reviewed with all foremen.",
+      "observed_by": "J. Martinez",
+      "report_id": "SV-2024-1255",
+      "project_site": "Harbor View Tower – Phase 2"
+    }
+  },
+  {
+    "source_file": "observation_010.txt",
+    "expected": {
+      "hazard_type": "PPE – eye protection",
+      "severity": "Medium",
+      "location": "Building B, 2nd floor, east wing (grinding/cutting zone)",
+      "date": "2024-12-04",
+      "corrective_action": "Stand-down completed; PPE station in place; weekly audits for next 4 weeks.",
+      "observed_by": "M. Chen",
+      "report_id": "CAL-2024-089",
+      "project_site": "Riverside Medical Center Expansion"
+    }
+  }
+]
