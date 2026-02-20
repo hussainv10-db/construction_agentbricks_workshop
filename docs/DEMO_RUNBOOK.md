@@ -1,6 +1,6 @@
 # Suffolk Construction – Agent Bricks Safety Demo Runbook
 
-This runbook walks through running the high-risk safety observations demo on Databricks Agent Bricks: **Information Extraction** and **Knowledge Assistant**, with emphasis on **tracing**, **evaluation**, and **automatic improvement from human feedback (ALHF)**.
+This runbook walks through running the high-risk safety observations demo on Databricks Agent Bricks: **Information Extraction**, **Knowledge Assistant**, **Genie (Safety Analytics)** over extracted data, and a **Multi-Agent Supervisor** that coordinates all three—with emphasis on **tracing**, **evaluation**, and **automatic improvement from human feedback (ALHF)**.
 
 ---
 
@@ -21,6 +21,9 @@ This runbook walks through running the high-risk safety observations demo on Dat
   - `schema/knowledge_assistant_task_description.md` – task description for Knowledge Assistant
   - `evaluation/expected_extractions.json` – expected extractions for evaluation
   - `evaluation/qa_pairs_knowledge_assistant.json` – sample Q&A for evaluation
+  - `schema/safety_observations_table_ddl.sql` – Delta table for extracted data (Genie)
+  - `schema/genie_space_instructions.md` – Genie space instructions and knowledge store tips
+  - [docs/GENIE_SAFETY_ANALYTICS.md](GENIE_SAFETY_ANALYTICS.md) – full Genie setup, queries, and scenarios
 
 ---
 
@@ -38,12 +41,16 @@ This runbook walks through running the high-risk safety observations demo on Dat
 
 3. Ensure the workspace user/role that will run Agent Bricks has **read** access to these volumes.
 
-### 1.2 Optional: Evaluation data in a table
+### 1.2 Safety observations table (for Genie)
 
-For a more polished evaluation demo, you can create a table with expected extractions:
+Create the Delta table that will hold **extracted** observation data so Genie can answer counts and trends:
 
-- Use `evaluation/expected_extractions.json` to build a Delta table with columns: `source_file`, and one column per expected field (e.g., `hazard_type`, `severity`, `location`, …).
-- Or keep the JSON and reference it when configuring evaluation in Agent Bricks (if the UI supports uploading expected outputs).
+1. Run `schema/safety_observations_table_ddl.sql` in your Unity Catalog catalog/schema to create `safety_observations`.
+2. Populate it either (a) from Information Extraction agent output (pipeline that writes extraction results into the table), or (b) for the demo, seed from `evaluation/expected_extractions.json` (map fields to table columns; see [GENIE_SAFETY_ANALYTICS.md](GENIE_SAFETY_ANALYTICS.md)).
+
+### 1.3 Optional: Evaluation data in a table
+
+For evaluation only (no Genie), you can also build a separate table from expected extractions for evaluation benchmarks. Or keep the JSON and reference it when configuring evaluation in Agent Bricks (if the UI supports uploading expected outputs).
 
 ---
 
@@ -106,7 +113,36 @@ Optional: Show the **evaluation dashboard** (if available) and mention that qual
 
 ---
 
-## Part 4: Demo flow (narrative order, ~25 min)
+## Part 3.5: Genie Safety Analytics (optional – structured data Q&A)
+
+Use the **extracted** safety observation data so users can ask “how many incidents?”, “by hazard type?”, “by project?”, “trends over time?” in natural language.
+
+1. **Table:** Ensure `safety_observations` exists and is populated (see §1.2). Schema: `schema/safety_observations_table_ddl.sql`.
+2. **Create Genie space:** In **AI/BI Genie**, create a new space (e.g., “Suffolk Safety Analytics”). Add the `safety_observations` table. Configure the **knowledge store**: table and column descriptions, synonyms, and space-level instructions from `schema/genie_space_instructions.md`.
+3. **Test Genie:** Ask the space directly: “How many safety observations do we have?” “Break down by hazard type.” “Which project has the most observations?” (See [GENIE_SAFETY_ANALYTICS.md](GENIE_SAFETY_ANALYTICS.md) for full query list and scenarios.)
+4. **Talking point:** “The same data we extracted from reports is now queryable in plain language—counts, breakdowns, trends—without writing SQL.”
+
+Full guide: **[GENIE_SAFETY_ANALYTICS.md](GENIE_SAFETY_ANALYTICS.md)**.
+
+---
+
+## Part 4: Multi-Agent Supervisor (optional – after bricks and Genie are deployed)
+
+Once **Information Extraction**, **Knowledge Assistant**, and **Genie (Safety Analytics)** are configured and deployed, add a **Supervisor Agent** so one assistant can route to all three.
+
+1. **Create Supervisor:** In Agent Bricks, create a new **Supervisor Agent** (multi-agent).
+2. **Task description:** Paste from `schema/supervisor_task_description.md` so the Supervisor knows about the Extractor, Policy Assistant, and **Safety Analytics (Genie)** and when to route to each.
+3. **Add subagents:**
+   - **Agent endpoints:** **Safety Observation Extractor** (Information Extraction), **Safety Policy Assistant** (Knowledge Assistant).
+   - **Genie Space:** **Safety Analytics** → your Genie space over `safety_observations`.
+4. **Test routing:** Use extraction-only, policy-only, **analytics-only** (e.g., “How many safety observations?” “Break down by hazard type”), and combined questions (see [MULTI_AGENT_SUPERVISOR.md](MULTI_AGENT_SUPERVISOR.md) for example questions and narrative).
+5. **Tracing:** Show in MLflow/Agent Bricks that the Supervisor calls the right subagent(s) and synthesizes the response.
+
+Full setup details, narrative, and example questions: **[MULTI_AGENT_SUPERVISOR.md](MULTI_AGENT_SUPERVISOR.md)**. Genie table and space setup: **[GENIE_SAFETY_ANALYTICS.md](GENIE_SAFETY_ANALYTICS.md)**.
+
+---
+
+## Part 5: Demo flow (narrative order, ~25–35 min)
 
 | Step | Duration | Action |
 |------|----------|--------|
@@ -115,7 +151,9 @@ Optional: Show the **evaluation dashboard** (if available) and mention that qual
 | 3. Evaluation | ~3 min | Show evaluation set and scores for the extraction agent. |
 | 4. Knowledge Assistant | 5–7 min | Connect corpus; ask 2–3 policy questions; show answers with **citations**. |
 | 5. ALHF | ~5 min | Give 1–2 natural language feedback items; ask a new question; show improved answer. |
-| 6. Recap | ~2 min | Two bricks, your data; tracing for trust; automatic evaluation; continuous improvement from expert feedback. |
+| 6. Recap (bricks) | ~2 min | Two bricks + Genie over extracted data; tracing; evaluation; continuous improvement from expert feedback. |
+| 7. **Genie** (optional) | ~3 min | Show Genie space: “How many observations?” “Break down by hazard type”; emphasize data comes from extraction table. |
+| 8. **Supervisor** (optional) | ~8–10 min | Introduce single entry point; ask extraction-only, policy-only, **analytics-only** (counts/trends), then combined questions; show routing and synthesis in tracing. |
 
 ---
 
@@ -135,3 +173,5 @@ Optional: Show the **evaluation dashboard** (if available) and mention that qual
 - **Extraction schema mismatch:** Ensure the UI schema matches `safety_observation_schema.json`; optional fields can be omitted if the UI does not support them.
 - **Knowledge Assistant not citing:** Reinforce in the task description: “Cite the specific document and section for each part of your answer.”
 - **ALHF not in UI:** Confirm your workspace has Agent Bricks with Knowledge Assistant and “Improve Quality” or equivalent; refer to [Databricks Agent Bricks docs](https://docs.databricks.com/aws/en/generative-ai/agent-bricks/knowledge-assistant).
+- **Supervisor not finding endpoints:** Ensure both bricks are deployed as agent endpoints and the Supervisor has permission to invoke them; use the same names (e.g., Safety Observation Extractor, Safety Policy Assistant, Safety Analytics) as in the task description.
+- **Genie / Safety Analytics:** Ensure `safety_observations` is populated and the Genie space has the table in its knowledge store; use `schema/genie_space_instructions.md` for descriptions and synonyms so “incident count” and hazard/project terms are understood.
